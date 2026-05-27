@@ -3,6 +3,26 @@ body {
     font-family: Georgia, Arial, sans-serif;
     color: #241b15;
     background-color: #f7f2ea;
+    position: relative;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("../img/banner.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.3;
+    pointer-events: none;
+    z-index: 0;
+}
+
+body > * {
+    position: relative;
+    z-index: 1;
 }
 
 .secao {
@@ -20,7 +40,7 @@ body {
 }
 
 .topo {
-    background-color: #17120f;
+    background-color: #0f0c0a;
     padding-top: 24px;
     padding-bottom: 24px;
     border-bottom: 4px solid #c99b55;
